@@ -1,0 +1,34 @@
+# --- Java / Maven (Backend) ---
+target/
+*.class
+*.jar
+*.war
+*.log
+logs/
+HELP.md
+!**/mvnw
+!**/mvnw.cmd
+!**/.mvn/wrapper/maven-wrapper.jar
+
+# --- Cấu hình chứa mật khẩu trên máy local ---
+backend/src/main/resources/application.properties
+.env
+.env.*
+!.env.example
+
+# --- Frontend (để sẵn cho bước làm FE) ---
+node_modules/
+dist/
+
+# --- IDE & Hệ điều hành ---
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+
+*.pem
+*.key
+id_rsa*
+results/raw/
